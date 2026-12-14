@@ -62,6 +62,7 @@
     "./components/menu.css": "./src/components/menu.css",
     "./components/popover.css": "./src/components/popover.css",
     "./components/tooltip.css": "./src/components/tooltip.css",
+    "./components/status-flag.css": "./src/components/status-flag.css",
     "./components/modal.css": "./src/components/modal.css",
     "./components/drawer.css": "./src/components/drawer.css",
     "./components/preview-overlay.css": "./src/components/preview-overlay.css",

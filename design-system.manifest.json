@@ -45,7 +45,11 @@
       "--layer-skip-link": "Optional consumer cascade override with a fallback in app-shell.css.",
       "--ac-stat-columns": "Optional stat-strip composition override with a fallback.",
       "--stack-gap": "Optional primitive composition override with a fallback.",
-      "--cluster-gap": "Optional primitive composition override with a fallback."
+      "--cluster-gap": "Optional primitive composition override with a fallback.",
+      "--status-flag-tone": "Optional per-product accent for the status flag, with a semantic fallback.",
+      "--status-flag-surface": "Optional per-product bubble surface for the status flag, with a semantic fallback.",
+      "--status-flag-text": "Optional per-product bubble text colour for the status flag, with a semantic fallback.",
+      "--status-flag-border": "Optional per-product bubble border for the status flag, with a semantic fallback."
     },
     "rule": "Every executable Design System token is defined once in the canonical package or explicitly classified as an optional external extension with a fallback. Product extensions may not redefine semantic roles, focus, generic anatomy or state meaning."
   },
@@ -285,7 +289,7 @@
       "textEditor", "exportSuite"
     ],
     "needsConsumerEvidence": [
-      "appTile", "metricCard", "sectionHeading", "tabs", "breadcrumb", "subnav",
+      "statusFlag", "appTile", "metricCard", "sectionHeading", "tabs", "breadcrumb", "subnav",
       "statStrip", "editorStudio"
     ],
     "maturity": {
@@ -303,7 +307,7 @@
       "textEditor", "exportSuite"
     ],
     "canonicalNeedsMoreRuntimeEvidence": [
-      "appTile", "metricCard", "sectionHeading", "tabs", "breadcrumb", "subnav",
+      "statusFlag", "appTile", "metricCard", "sectionHeading", "tabs", "breadcrumb", "subnav",
       "statStrip", "editorStudio"
     ],
     "evidenceRequired": ["combobox", "dataGrid", "contextMenu", "nestedMenu", "commandPalette", "megaMenu", "workspaceSwitcher", "resizableSidebar", "breadcrumbOverflow", "dockingPanel"],
@@ -455,6 +459,7 @@
       "menu": "./src/components/menu.css",
       "popover": "./src/components/popover.css",
       "tooltip": "./src/components/tooltip.css",
+      "statusFlag": "./src/components/status-flag.css",
       "modal": "./src/components/modal.css",
       "drawer": "./src/components/drawer.css",
       "previewOverlay": "./src/components/preview-overlay.css",

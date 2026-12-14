@@ -49,6 +49,7 @@ Fecha: 2026-09-21. Inventario real (no aspiracional) derivado de `design-system.
 | menu | `menu.css` | canonical | anclora-talent, anclora-shiftimport, anclora-private-estates |
 | popover | `popover.css` | canonical | anclora-content-generator-ai, anclora-talent |
 | tooltip | `tooltip.css` | canonical | anclora-shiftimport, anclora-talent |
+| statusFlag | `status-flag.css` | canonical (needs more runtime evidence) | CleanSheet, PurgeDoc and the Identity sign-in screens |
 | drawer | `drawer.css` | canonical | anclora-shiftimport, anclora-command-center |
 | previewOverlay | `preview-overlay.css` | `canonical` (parte de `editorial-preview-controls`) | `anclora-talent` |
 | previewControls | `preview-controls.css` | `canonical` | `anclora-talent` |
