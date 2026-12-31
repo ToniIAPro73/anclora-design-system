@@ -1,6 +1,6 @@
 # Guía y plantilla de `DESIGN.md` por producto
 
-> **Autoridad normativa:** [`anclora-governance/standards/DESIGN_ADOPTION_STANDARD.md`](../../../anclora-governance/standards/DESIGN_ADOPTION_STANDARD.md) (propuesta `D-2026-0075`).
+> **Autoridad normativa:** [`anclora-governance/standards/DESIGN_ADOPTION_STANDARD.md`](../../../anclora-governance/standards/DESIGN_ADOPTION_STANDARD.md) (decisión `D-2026-0075`, aprobada el 2026-12-31).
 > **Caso de referencia inicial:** `anclora-impulso/DESIGN.md` (commit `c08ed0f`, piloto Stitch cerrado con `PASS_WITH_GAPS`).
 > **Alcance:** Esta guía sirve para cualquier producto Anclora sin imponer los colores, tipografía ni layouts específicos de Impulso.
 

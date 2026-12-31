@@ -243,7 +243,7 @@
 
 /* CORRECTED 2026-08: #FF6A00 confirmado por comentario explícito en el código
    fuente real (app/globals.css, comentario "Accent Orange #FF6A00").
-   CORRECTED 2026-12 (D-2026-0074, propuesta): fondo oscuro alineado con el
+   CORRECTED 2026-12 (D-2026-0074, aprobada): fondo oscuro alineado con el
    código real de anclora-impulso (#1A1C2B slate-navy; 5.87:1 con #FF6A00).
    Valor anterior: #1d130d / #281910 / #342117 (espresso cálido). */
 .product-anclora-impulso {
