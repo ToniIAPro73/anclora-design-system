@@ -242,18 +242,21 @@
 }
 
 /* CORRECTED 2026-08: #FF6A00 confirmado por comentario explícito en el código
-   fuente real (app/globals.css, comentario "Accent Orange #FF6A00"). */
+   fuente real (app/globals.css, comentario "Accent Orange #FF6A00").
+   CORRECTED 2026-12 (D-2026-0074, propuesta): fondo oscuro alineado con el
+   código real de anclora-impulso (#1A1C2B slate-navy; 5.87:1 con #FF6A00).
+   Valor anterior: #1d130d / #281910 / #342117 (espresso cálido). */
 .product-anclora-impulso {
-  --bg: #1d130d;
-  --bg-raised: #281910;
-  --bg-strong: #342117;
-  --fg1: #fff2e9;
-  --fg2: rgba(255, 242, 233, 0.72);
-  --fg3: #f0ac7b;
+  --bg: #1a1c2b;
+  --bg-raised: #232638;
+  --bg-strong: #2d3148;
+  --fg1: #f5f6fb;
+  --fg2: rgba(245, 246, 251, 0.72);
+  --fg3: #ffb27d;
   --accent: var(--coin-impulso);
-  --border: rgba(224, 122, 60, 0.18);
-  --line-soft: rgba(255, 242, 233, 0.06);
-  --line-strong: rgba(224, 122, 60, 0.32);
+  --border: rgba(255, 106, 0, 0.22);
+  --line-soft: rgba(245, 246, 251, 0.08);
+  --line-strong: rgba(255, 106, 0, 0.36);
   font-family: var(--font-internal);
 }
 
